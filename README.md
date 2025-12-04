@@ -325,7 +325,7 @@ If you find HireScope helpful, please consider:
 
 <div align="center">
 
-**Made with ❤️ by [Parth Sharma](https://github.com/ParthSharma272)**
+**Made with ❤️ by [Parth Sharma] and [Sankalp Singh]**
 
 **© 2025 HireScope. All Rights Reserved.**
 

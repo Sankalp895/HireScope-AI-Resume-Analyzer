@@ -304,10 +304,9 @@ Open your browser and navigate to:
 
 **Parth Sharma**
 
-- 📧 Email: [parthsharma23212@gmail.com](mailto:parthsharma23212@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/parth-sharma-08b1b424b](https://www.linkedin.com/in/parth-sharma-08b1b424b/)
-- 🐙 GitHub: [@ParthSharma272](https://github.com/ParthSharma272)
-- 📝 Medium: [@parthsharma23212](https://medium.com/@parthsharma23212)
+- 📧 Email: [sankalp895@gmail.com](mailto:sankalp895@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/sankalp-singh-420b3a246](https://www.linkedin.com/in/sankalp-singh-420b3a246/)
+- 🐙 GitHub: [@Sankalp895](https://github.com/Sankalp895)
 - 🌐 Portfolio: [portfolio-website-f311.vercel.app](https://portfolio-website-f311.vercel.app/)
 
 ---
@@ -317,7 +316,7 @@ Open your browser and navigate to:
 If you find HireScope helpful, please consider:
 
 - ⭐ **Star this repository** 
-- 🐛 **Report bugs** and suggest features via [Issues](https://github.com/ParthSharma272/HireScope/issues)
+- 🐛 **Report bugs** and suggest features via [Issues](mailto:sankalp895@gmail.com)
 - 🤝 **Contribute** code or documentation
 - 💬 **Share** with your network
 
